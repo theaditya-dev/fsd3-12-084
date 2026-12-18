@@ -5,7 +5,7 @@ const Product = ({ title, thumbnail, price, rating, description }) => {
       <div className="product-details">
         <div className="product-heading">
           <h2>{title}</h2>
-          <span className="product-rating">★ {rating}</span>
+          <span className="product-rating">★    {rating}</span>
         </div>
         <p className="product-description">{description}</p>
         <div className="product-footer">
